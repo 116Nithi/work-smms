@@ -1,0 +1,18 @@
+{
+  "name": "linebot-langchain",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.0",
+    "@langchain/google-genai": "^0.1.8",
+    "@line/bot-sdk": "^9.9.0",
+    "axios": "^1.15.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "mysql2": "^3.6.5"
+  }
+}
